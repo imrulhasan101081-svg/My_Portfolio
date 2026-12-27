@@ -47,7 +47,7 @@ const About = () => {
             Recognizing these contributions, I have been **invited to contribute my research to prestigious international conferences**, including **FLICS 2026** (The 2nd International Conference on Federated Learning and Intelligent Computing Systems) and **HAXD 2026** (The 2nd International Conference on Human-AI Interaction & Experience Design) in **Valencia, Spain**.
           </motion.p>
           <motion.p variants={blurRevealVariants}>
-            Beyond research, I'm dedicated to building products that create real impact. As the Head Developer of <strong>AZO</strong>, I lead the development of a multi-venture digital platform, while also founding <strong>GROWMICK Agency</strong>, helping businesses leverage AI and modern web technologies to accelerate growth.
+            Beyond research, I'm dedicated to building products that create real impact. As the Head Developer of <strong>AZO</strong>, I lead the development of a multi-venture digital platform, while also founding <strong>GROWMICK Agency</strong>, an AI-integrated consultancy helping businesses adopt intelligent automation and modern digital systems to accelerate growth. Most recently, I created <strong>dreamsmithcoown.com</strong> and serve as the company's <strong>AI Consultant</strong>.
           </motion.p>
           
           <motion.div className="about-actions" variants={blurRevealVariants}>

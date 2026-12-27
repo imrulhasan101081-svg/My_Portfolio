@@ -20,9 +20,15 @@ const Projects = () => {
     },
     { 
       title: "GROWMICK Agency", 
-      desc: "An AI-powered web design and digital marketing agency delivering AI-assisted web experiences and growth-focused marketing services.", 
+      desc: "An AI-integrated consultancy helping businesses adopt intelligent automation, custom AI workflows, and modern digital systems to scale operations and growth.", 
       category: "Founder · March 2026",
       image: "/showmick_6.jpg" 
+    },
+    { 
+      title: "dreamsmithcoown.com", 
+      desc: "Created the dreamsmithcoown.com website and serve as the AI Consultant for the company, guiding AI strategy, integration, and intelligent product capabilities.", 
+      category: "Website Creator & AI Consultant",
+      image: "/showmick_3.jpg" 
     },
     { 
       title: "Future Venture", 
