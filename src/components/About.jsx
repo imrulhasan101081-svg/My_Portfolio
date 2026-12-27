@@ -44,15 +44,15 @@ const About = () => {
             My research focuses on continual learning and open-set intrusion detection for smart grid cybersecurity, where I'm developing intelligent AI models capable of detecting previously unseen cyberattacks. Alongside my undergraduate thesis, I've authored and contributed to multiple research publications in machine learning and intelligent systems.
           </motion.p>
           <motion.p variants={blurRevealVariants}>
-            Recognizing these contributions, I have been **invited to contribute my research to prestigious international conferences**, including **FLICS 2026** (The 2nd International Conference on Federated Learning and Intelligent Computing Systems) and **HAXD 2026** (The 2nd International Conference on Human-AI Interaction & Experience Design) in **Valencia, Spain**.
+            Recognizing these contributions, I have been <strong>invited to contribute my research to prestigious international conferences</strong>, including <strong>FLICS 2026</strong> (The 2nd International Conference on Federated Learning and Intelligent Computing Systems) and <strong>HAXD 2026</strong> (The 2nd International Conference on Human-AI Interaction &amp; Experience Design) in <strong>Valencia, Spain</strong>.
           </motion.p>
           <motion.p variants={blurRevealVariants}>
-            Beyond research, I'm dedicated to building products that create real impact. As the Head Developer of <strong>AZO</strong>, I lead the development of a multi-venture digital platform, while also founding <strong>GROWMICK Agency</strong>, an AI-integrated consultancy helping businesses adopt intelligent automation and modern digital systems to accelerate growth. Most recently, I created <strong>dreamsmithcoown.com</strong> and serve as the company's <strong>AI Consultant</strong>.
+            Beyond research, I'm dedicated to building products that create real impact. As the Head Developer of <strong>AZO</strong>, I lead the development of a multi-venture digital platform, while also founding <strong>GROWMICK Agency</strong>, an AI-integrated consultancy helping businesses adopt intelligent automation and modern digital systems to accelerate growth. Most recently, I built <strong>dreamsmithcoown.com</strong> for <strong>Dream Smith Properties Pvt. Ltd.</strong>'s fractional real estate venture, <strong>Dream Smith Co-Own</strong>, where I also serve as <strong>AI Consultant</strong>.
           </motion.p>
           
           <motion.div className="about-actions" variants={blurRevealVariants}>
             <a href="/Showmick_CV.docx" download className="lux-link" style={{ marginRight: "2rem" }}>Download CV (.docx)</a>
-            <a href="mailto:imrulhasan101081@gmail.com" className="lux-link">Get in Touch</a>
+            <a href="mailto:imrul.hasan.showmick@gmail.com" className="lux-link">Get in Touch</a>
           </motion.div>
         </motion.div>
       </div>

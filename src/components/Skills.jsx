@@ -4,12 +4,12 @@ import './Skills.css';
 
 const Skills = () => {
   const skillsData = [
-    { cat: "Programming", items: ["Python", "Java", "JavaScript"] },
-    { cat: "Web Development", items: ["MERN Stack", "MongoDB & Express.js", "React & Node.js"] },
-    { cat: "Machine Learning", items: ["CNNs & Transformers", "BiGRUs & GATs", "Federated Learning"] },
-    { cat: "Leadership & ops", items: ["Team & budget management", "Public relations", "Cross-functional coordination"] },
-    { cat: "Design & branding", items: ["Brand identity development", "Logo & visual systems", "Premium positioning strategy"] },
-    { cat: "Languages", items: ["Bangla — native", "English — advanced", "Hindi"] }
+    { cat: "Languages & Core", items: ["Python", "JavaScript (ES6+)", "Java", "SQL"] },
+    { cat: "Full-Stack & Systems", items: ["React & Vite", "Node.js & Express.js", "MongoDB & REST APIs", "Framer Motion & Lenis"] },
+    { cat: "AI & Machine Learning", items: ["PyTorch · CNNs & Transformers", "BiGRUs & Graph Attention (GAT)", "Federated & Continual Learning", "LLM Workflows & AI Consulting"] },
+    { cat: "Leadership & Strategy", items: ["AI Adoption & Advisory", "Team & Budget Management", "Cross-Functional Execution"] },
+    { cat: "Design & Brand Systems", items: ["Editorial UI & UX Architecture", "Brand Identity & Positioning", "Visual Systems & Prototyping"] },
+    { cat: "Languages", items: ["Bangla — Native", "English — Advanced", "Hindi — Conversational"] }
   ];
 
   return (

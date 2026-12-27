@@ -3,11 +3,11 @@ import { motion } from 'framer-motion';
 import './Hero.css';
 
 const Hero = () => {
-  // 3 HD Photos
+  // 3 Optimized HD Portraits
   const [cards, setCards] = useState([
-    { id: 3, src: '/showmick_5.jpg', title: 'Machine Learning Research', rot: 4, scale: 0.9 },
-    { id: 2, src: '/showmick_3.jpg', title: 'Computer Science & Engineering', rot: -3, scale: 0.95 },
-    { id: 1, src: '/showmick_2.jpg', title: 'Venture Builder & Developer', rot: 0, scale: 1 }
+    { id: 3, src: '/showmick_5.webp', title: 'Machine Learning Research', rot: 4, scale: 0.9 },
+    { id: 2, src: '/showmick_3.webp', title: 'Computer Science & Engineering', rot: -3, scale: 0.95 },
+    { id: 1, src: '/showmick_2.webp', title: 'Venture Builder & AI Consultant', rot: 0, scale: 1 }
   ]);
 
   // Handle throwing a card off the deck

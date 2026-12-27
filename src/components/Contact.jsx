@@ -36,7 +36,6 @@ const Contact = () => {
             <Magnetic><a href="https://github.com/imrulhasanshowmick-glitch" target="_blank" rel="noopener"><span>GH</span> GitHub</a></Magnetic>
             <Magnetic><a href="mailto:imrul.hasan.showmick@g.bracu.ac.bd"><span>Academic</span> imrul.hasan.showmick@g.bracu.ac.bd</a></Magnetic>
             <Magnetic><a href="mailto:imrul.hasan.showmick@gmail.com"><span>Queries</span> imrul.hasan.showmick@gmail.com</a></Magnetic>
-            <Magnetic><a href="tel:+8801744585025"><span>Tel</span> Phone</a></Magnetic>
             <Magnetic><a href="https://www.instagram.com/_show.by.mick_/" target="_blank" rel="noopener"><span>IG</span> Instagram</a></Magnetic>
             <Magnetic><a href="https://scholar.google.com/citations?user=lkSmAvYAAAAJ&hl=en" target="_blank" rel="noopener"><span>Scholar</span> Scholar</a></Magnetic>
             <Magnetic><a href="https://www.researchgate.net/profile/Md-Showmick" target="_blank" rel="noopener"><span>RG</span> ResearchGate</a></Magnetic>
