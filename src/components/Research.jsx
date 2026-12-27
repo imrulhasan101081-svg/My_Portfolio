@@ -89,8 +89,8 @@ const Research = () => {
           </div>
 
           <div className="research-links">
-            <a href="https://scholar.google.com/citations?user=lkSmAvYAAAAJ&hl=en" target="_blank" rel="noopener" className="lux-link">Google Scholar</a>
-            <a href="https://www.researchgate.net/profile/Md-Showmick" target="_blank" rel="noopener" className="lux-link" style={{ marginLeft: "2rem" }}>ResearchGate</a>
+            <a href="https://scholar.google.com/citations?user=lkSmAvYAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" className="lux-link">Google Scholar</a>
+            <a href="https://www.researchgate.net/profile/Md-Showmick" target="_blank" rel="noopener noreferrer" className="lux-link" style={{ marginLeft: "2rem" }}>ResearchGate</a>
           </div>
         </motion.div>
 
@@ -153,7 +153,7 @@ const Research = () => {
         
         <div className="pub-list">
           {publications.map((pub, i) => (
-            <a href={pub.link} target="_blank" rel="noopener" className="pub-row" key={i}>
+            <a href={pub.link} target="_blank" rel="noopener noreferrer" className="pub-row" key={i}>
               <div className="pub-year">{pub.year}</div>
               <div className="pub-info">
                 <h4>{pub.title}</h4>
