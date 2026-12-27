@@ -48,14 +48,19 @@ const PROJECTS = [
   },
   {
     title: "Dream Smith Co-Own",
-    desc: "Architected and built dreamsmithcoown.com—a fractional real estate co-ownership platform for Dream Smith Properties Pvt. Ltd.—and serve as AI Consultant, advising on intelligent automation, digital investor workflows, and AI-driven platform strategy.",
+    desc: "Architected and built dreamsmithcoown.com—a bilingual (EN/বাংলা) fractional real estate co-ownership platform for Dream Smith Properties Pvt. Ltd.—and serve as AI Consultant, advising on intelligent automation, digital investor workflows, and AI-driven platform strategy.",
     category: "Platform Architect & AI Consultant",
-    image: "/preview-dreamsmith.webp",
-    stack: ["Web Architecture", "PropTech", "AI Consulting", "Digital Verification"],
+    image: "/dreamsmith-hero.webp",
+    gallery: [
+      { src: "/dreamsmith-hero.webp", caption: "Landing Experience" },
+      { src: "/dreamsmith-simulator.webp", caption: "Multi-Currency Equity Simulator" },
+      { src: "/dreamsmith-chihno.webp", caption: "Chihno Investment Details" }
+    ],
+    stack: ["Web Architecture", "PropTech", "AI Consulting", "Bilingual EN/বাংলা", "Equity Simulator"],
     highlights: [
       "Built dreamsmithcoown.com for Dream Smith Properties Pvt. Ltd. to launch their fractional real estate co-ownership model.",
-      "Structured digital presentation for notarized co-ownership, buy-back assurances, and QR-verified investor certificates.",
-      "Serves as AI Consultant guiding intelligent automation, investor experience, and AI-enabled platform roadmap."
+      "Engineered an interactive multi-currency Equity Allocation Simulator (BDT/USD/GBP/AED), live unit reservation tracking, and Azo Cares transparency ledger.",
+      "Serves as AI Consultant guiding intelligent automation, investor verification workflows, and AI-enabled platform roadmap."
     ],
     link: "https://www.dreamsmithcoown.com",
     linkLabel: "Visit dreamsmithcoown.com"
@@ -195,8 +200,20 @@ const Projects = () => {
               </button>
 
               <div className="proj-modal-grid">
-                <div className="proj-modal-visual">
-                  <img src={selectedProject.image} alt={selectedProject.title} />
+                <div className="proj-modal-visual-col">
+                  <div className="proj-modal-visual">
+                    <img src={selectedProject.image} alt={selectedProject.title} />
+                  </div>
+                  {selectedProject.gallery && (
+                    <div className="proj-modal-gallery">
+                      {selectedProject.gallery.map((shot) => (
+                        <div className="proj-gallery-thumb" key={shot.src}>
+                          <img src={shot.src} alt={shot.caption} />
+                          <span>{shot.caption}</span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
                 </div>
 
                 <div className="proj-modal-body">
