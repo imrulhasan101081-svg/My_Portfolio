@@ -45,7 +45,7 @@ const Contact = () => {
 
       <footer className="footer">
         <p>© {new Date().getFullYear()} Md Imrul Hasan Showmick</p>
-        <p>showmickhasan.com · Dhaka, Bangladesh</p>
+        <p>showmickhasan.me · Dhaka, Bangladesh</p>
       </footer>
     </section>
   );
